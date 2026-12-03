@@ -1,5 +1,5 @@
 - 👋 Olá, eu sou o Gustavo Farias
 - 👀 Tenho interesse em JavaScript, Dart, Python, Flutter, React, Next, TypeScript e Node.js
-- 🌱 Estou aprimorando minhas habilidades em Desenvolvimento Mobile com flutter e Dart
+- 🌱 Estou aprimorando minhas habilidades em Desenvolvimento Back-end com C#
 - 💞️ Estou sempre aberto a contribuir com projetos, aprender novas tecnologias e compartilhar conhecimento.
 - 📫 gustavofarias.dev@gmail.com
